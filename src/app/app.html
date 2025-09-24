@@ -1,0 +1,24 @@
+<p>Hello my name is 
+  : {{nome()}}
+</p>
+
+<!-- puxando a imagem do app.ts -->
+<img [src]="img" alt="">
+
+<button (click) = "darOi($event)">Dar oi</button>
+
+<!-- importando o header que está na ásta Components/header -->
+<app-header></app-header>
+
+@if(disabled){
+  <p>Oi</p>
+}
+@else {
+  <p>Adios</p>
+}
+
+<!-- usando o for para imprimir itens de uma lista -->
+
+@for (toDo of toDos ; track $index) {
+  <li>{{toDo}} - {{$index}}</li>
+}
